@@ -1,0 +1,11 @@
+/target
+.env
+.DS_Store
+.agents/
+.cursor/
+.github/
+.jetro/
+.mcp.json
+.windsurfrules
+AGENT.md
+CLAUDE.md
